@@ -6,6 +6,8 @@ Universidad: Universidad Federico Henríquez y Carvajal (UFHEC)
 
 Asignatura: Programación Web I
 
+Entregado por: Claritza Barry LR-2025-03141
+
 Unidad: 2 - HTML
 
 Modalidad: Individual
